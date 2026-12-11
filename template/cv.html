@@ -1,0 +1,197 @@
+{% extends 'base.html' %}
+{% block content %}
+<center>
+    {% if portfolio %}
+
+
+    <h1>{{ portfolio.name }}</h1>
+    <hr>
+
+    <h2>About Me</h2>
+
+    <p>
+        {{ portfolio.about_me }}
+    </p>
+    <hr>
+
+    <h2>Education</h2>
+
+    <p>
+        {{ portfolio.education|linebreaksbr }}
+    </p>
+    <hr>
+
+    <h2>Skills</h2>
+
+    <p>
+        {{ portfolio.skills|linebreaksbr }}
+    </p>
+
+    <hr>
+    <h2>Projects</h2>
+
+    <p>
+        {{ portfolio.projects }}
+    </p>
+
+    <hr>
+    <h2>Experience</h2>
+
+    <p>
+        {{ portfolio.experience }}
+    </p>
+
+    <hr>
+    <h2>Contact</h2>
+
+
+    <p>
+        <strong>Phone:</strong>
+        {{ portfolio.phone }}
+    </p>
+
+    <p>
+        <strong>Email:</strong>
+        {{ portfolio.email }}
+    </p>
+
+    <p>
+        <strong>Address:</strong>
+        {{ portfolio.address }}
+    </p>
+    <hr>
+    {% else %}
+
+    <h2>
+        Portfolio information is not available.
+    </h2>
+
+    {% endif %}
+</center>
+
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My CV</title>
+</head>
+
+<body>
+
+    <h1> kazi Sazzad Hossain</h1>
+
+    <p>
+        Email: sazzad@gmail.com <br>
+        Phone: +8801634845501 <br>
+        Address: Dhaka, Bangladesh <br>
+        GitHub: github.com <br>
+        LinkedIn: linkedin.com
+    </p>
+
+    <hr>
+
+    <h2>Career Objective</h2>
+    <p>
+        A motivated Computer Science and Engineering student seeking an opportunity
+        to develop my skills in software development and web development.
+    </p>
+    <hr>
+    <h2>Education</h2>
+
+    <h3>Bachelor of Science in Computer Science and Engineering</h3>
+    <p>
+        Bangladesh University of Business and Technology (BUBT)<br>
+        CGPA: 3.75
+    </p>
+
+    <h3>Higher Secondary Certificate (HSC)</h3>
+    <p>
+        Noakhali Govt College <br>
+        Science Group
+    </p>
+
+    <h3>Secondary School Certificate (SSC)</h3>
+    <p>
+        Noakhali Zilla School <br>
+        Science Group
+    </p>
+
+    <hr>
+
+    <h2>Technical Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React.js</li>
+        <li>TypeScript</li>
+        <li>Java</li>
+        <li>C++</li>
+        <li>Python</li>
+        <li>MongoDB</li>
+        <li>Git & GitHub</li>
+        <li>Android Studio</li>
+    </ul>
+    <hr>
+    <h2>Projects</h2>
+
+    <h3>Doctor Shaheb - Android Application</h3>
+    <p>
+        Developed an Android healthcare application for doctor appointments,
+        consultation, medicine reminders and health-related services.
+    </p>
+
+    <h3>Book Management Web Application</h3>
+    <p>
+        Developed a web application using React and Next.js to display books,
+        manage reading lists and maintain a wishlist.
+    </p>
+    <hr>
+    <h2>Languages</h2>
+    <ul>
+        <li>Bangla - Native</li>
+        <li>English - Good Working Proficiency</li>
+    </ul>
+    <hr>
+    <h2>Interests</h2>
+    <ul>
+        <li>Software Development</li>
+        <li>Web Development</li>
+        <li>Java Programming</li>
+        <li>Learning New Technologies</li>
+    </ul>
+    <hr>
+    <h2>Personal Information</h2>
+    <p>
+        Name: Sazzad Hossain<br>
+        Nationality: Bangladeshi<br>
+        Religion: Islam
+    </p>
+
+
+</body>
+
+</html> -->

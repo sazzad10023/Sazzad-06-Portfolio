@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+    {% block content %}
+    <center>
+    <h1>Admin Dashboard</h1>
+
+    {% if portfolio %}
+
+    <h2>{{ portfolio.name }}</h2>
+
+    <p>{{ portfolio.email }}</p>
+    <p>{{ portfolio.phone }}</p>
+    <p>{{ portfolio.address }}</p>
+    <p>{{ portfolio.education |linebreaksbr }}</p>
+    <p>{{ portfolio.skills|linebreaksbr }}</p>
+    <p>{{ portfolio.projects }}</p>
+    <p>{{ portfolio.experience }}</p>
+    <p>{{ portfolio.about_me}}</p>
+
+   <button style="background-color: rgb(88, 88, 233); "><a style="color: rgb(226, 220, 220);" href="{% url 'portfolioUpdate' %}">Update Portfolio</a></button>
+    {% else %}
+
+    <p>No portfolio information found.</p>
+
+    <a href="{% url 'portfolioUpdate' %}">
+        Add Portfolio Information
+    </a>
+
+    {% endif %}
+    </center> 
+  {% endblock %}
